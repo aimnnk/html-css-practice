@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            height: 3000px;
+        }
+
+        .header {
+            display: flex;
+        }
+
+        .sidebar1 {
+            background-color: rgb(33, 33, 33);
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            padding-top: 10px;
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        .profile-picture {
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .sidebar2 {
+            background-color: rgb(55, 55, 55);
+            position: fixed;
+            left: 88px;
+            top: 0;
+            bottom: 0;
+            width: 150px;
+            padding-top: 15px;
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+
+        .header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .name {
+            font-size: 14px;
+            color: white;
+        }
+
+        .create-new {
+            font-size: 25px;
+            color: gray;
+            font-weight: bold;
+        }
+        
+        .channel {
+            color: gray;
+            margin-bottom: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar1">
+        <div>
+            <div>
+                <img class="profile-picture" src="channel-picture/channel-4.jpeg" alt="">
+            </div>
+        
+            <div>
+                <img class="profile-picture" src="channel-picture/channel-5.jpeg" alt="">
+            </div>
+
+            <div>
+                <img class="profile-picture" src="channel-picture/channel-6.jpeg" alt="">
+            </div>
+        </div>
+        <div class="sidebar2">
+            <div class="header">
+                <div class="name">INFO</div>
+                <div class="create-new">+</div>
+            </div>
+            <div class="channel"># new-video</div>
+            <div class="channel"># updates</div>
+            <div class="channel"># faq</div>
+        </div>
+    </div>
+</body>
+</html>

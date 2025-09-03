@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        div {
+            font-family: Arial;
+        }
+
+        .tweet {
+            display: flex;
+            flex-direction: row;
+            width: 420px;
+            margin-top: 10px;
+            margin-left: 20px;
+        }
+
+        .profile-container {
+            margin-right: 20px;
+        }
+
+        .profile-picture {
+            border-radius: 50px;
+            object-fit: cover;
+        }
+
+        .tweet-column {
+            flex: 1;
+        }
+
+        .tweet-header {
+            display: flex;
+            flex-direction: row;
+            margin-bottom: 5px;
+        }
+
+        .author-name {
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .author-handle {
+            color: rgb(120, 120, 120);;
+        }
+
+        .tweet-content {
+            line-height: 20px;
+            margin-bottom: 15px;
+        }
+
+        .youtube-preview {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            border-style: solid;
+            border-width: 1px;
+            border-color: rgb(200, 200, 200);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .thumbnail-column {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(220, 220, 220);
+            margin-right: 10px;
+        }
+
+        .youtube-details {
+            flex: 1;
+        }
+
+        .youtube-website {
+            color: rgb(120, 120, 120);
+            margin-bottom: 3px;
+        }
+
+        .youtube-desc {
+            line-height: 22px;
+        }
+    </style>
+</head>
+<body>
+    <div class="tweet">
+        <div class="profile-container">
+            <img class="profile-picture" src="channel-picture/channel-2.jpeg" alt="">
+        </div>
+        <div class="tweet-column">
+            <div class="tweet-header">
+                <div class="author-name">supersimple.dev</div>
+                <div class="author-handle">@SupersimpleDev</div>
+            </div>
+            <div class="tweet-content">
+                what is backend web development? a complete overview. new video is up!
+            </div>
+            <div class="youtube-preview">
+                <div class="thumbnail-column"></div>
+                <div class="youtube-details">
+                    <div class="youtube-website">youtube.com</div>
+                    <div class="youtube-desc">backend web development - a complete overview (2021)</div>
+                </div>   
+            </div>
+        </div>
+    </div>
+</body>
+</html>
